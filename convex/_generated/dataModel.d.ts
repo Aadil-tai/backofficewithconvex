@@ -170,6 +170,29 @@ export type DataModel = {
     searchIndexes: {};
     vectorIndexes: {};
   };
+  contactMessages: {
+    document: {
+      createdAt: number;
+      email: string;
+      message: string;
+      name: string;
+      _id: Id<"contactMessages">;
+      _creationTime: number;
+    };
+    fieldPaths:
+      | "_creationTime"
+      | "_id"
+      | "createdAt"
+      | "email"
+      | "message"
+      | "name";
+    indexes: {
+      by_id: ["_id"];
+      by_creation_time: ["_creationTime"];
+    };
+    searchIndexes: {};
+    vectorIndexes: {};
+  };
   customers: {
     document: {
       name: string;

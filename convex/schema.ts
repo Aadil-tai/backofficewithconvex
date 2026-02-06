@@ -70,4 +70,12 @@ export default defineSchema({
   })
     .index("by_orderId", ["orderId"])
     .index("by_shopId", ["shopId"]),
+
+  // Contact form submissions from the landing page
+  contactMessages: defineTable({
+    name: v.string(),
+    email: v.string(),
+    message: v.string(),
+    createdAt: v.number(),
+  }),
 });
